@@ -1,0 +1,105 @@
+.app-container {
+  font-family: 'Roboto', sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+.header {
+  background-color: #3367d6;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.app-logo {
+  width: 150px;
+}
+
+.search-input-container {
+  background-color: #ffffff;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+}
+
+.search-icon {
+  width: 20px;
+  margin-right: 10px;
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  padding: 10px;
+  font-size: 16px;
+  width: 300px;
+}
+
+.history-list-container {
+  padding: 20px;
+}
+
+.history-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #ececec;
+}
+
+.history-item:last-child {
+  border-bottom: none;
+}
+
+.time-logo-title {
+  display: flex;
+  align-items: center;
+}
+
+.time {
+  color: #64748b;
+  margin-right: 15px;
+}
+
+.domain-logo {
+  width: 40px;
+  height: 40px;
+  margin-right: 15px;
+}
+
+.title {
+  color: #475569;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.domain {
+  color: #64748b;
+}
+
+.delete-button {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.delete-icon {
+  width: 25px;
+}
+
+.empty-history {
+  color: #64748b;
+  font-size: 18px;
+  text-align: center;
+}
